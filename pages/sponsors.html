@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sponsor | Kalinga Baguio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="one-page">
+    <!-- PAGE BANNER -->
+    <header class="page-hero">
+      <nav class="navbar" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="education.html">Education</a>
+        <a href="hiring.html">Hiring</a>
+        <a href="sponsor.html" class="active">Sponsor/Donate</a>
+        <a href="FAQ.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="page-hero-content">
+        <h1>Sponsor a Cleaner Baguio</h1>
+        <p>Your support pays our workers and keeps the City of Pines clean.</p>
+      </div>
+    </header>
+
+    <main class="hire-main">
+      <!-- INFO PANEL -->
+      <aside class="hire-info" aria-labelledby="info-heading">
+        <h2 id="info-heading">Sponsor Tiers</h2>
+
+        <ul class="hire-list">
+          <li>🥉 <strong>Bronze</strong> – ₱1,000: pays for 2 worker shifts</li>
+          <li>🥈 <strong>Silver</strong> – ₱5,000: supplies for a full cleanup day</li>
+          <li>🥇 <strong>Gold</strong> – ₱10,000+: sponsors a whole area for a month</li>
+        </ul>
+
+        <h3>Where Your Money Goes</h3>
+        <ul class="hire-list">
+          <li>💰 <strong>60%</strong> worker pay</li>
+          <li>🧤 <strong>25%</strong> gloves, bags, and vests</li>
+          <li>📋 <strong>15%</strong> transport and operations</li>
+        </ul>
+      </aside>
+
+      <!-- SPONSOR FORM -->
+      <section class="hire-form-card" aria-labelledby="form-heading">
+        <h2 id="form-heading">Become a Sponsor</h2>
+
+        <form class="hire-form" action="#thanks">
+          <div class="form-field">
+            <label for="sponsorname">Name / Organization</label>
+            <input type="text" id="sponsorname" name="sponsorname" placeholder="Name or Company Name" required />
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="name@email.com" required />
+          </div>
+
+          <div class="form-field full">
+            <label for="address">Address</label>
+            <input type="text" id="address" name="address" placeholder="Street, Barangay, City" required />
+          </div>
+
+          <div class="form-field">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="09XX XXX XXXX" required />
+          </div>
+
+          <div class="form-field">
+            <label for="sponsortype">I am a...</label>
+            <select id="sponsortype" name="sponsortype" required>
+              <option value="" disabled selected>Select one</option>
+              <option value="business">Business</option>
+              <option value="school">School / Organization</option>
+              <option value="individual">Individual</option>
+              <option value="group">Community Group</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="tier">Sponsor Tier</label>
+            <select id="tier" name="tier" required>
+              <option value="" disabled selected>Select one</option>
+              <option value="bronze">Bronze – ₱1,000</option>
+              <option value="silver">Silver – ₱5,000</option>
+              <option value="gold">Gold – ₱10,000+</option>
+              <option value="custom">Custom amount</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="contribution">I Want to Give</label>
+            <select id="contribution" name="contribution" required>
+              <option value="" disabled selected>Select one</option>
+              <option value="cash">Cash donation</option>
+              <option value="supplies">Supplies (gloves, bags, etc.)</option>
+              <option value="both">Both</option>
+            </select>
+          </div>
+
+          <div class="form-field full">
+            <label for="note">Message (optional)</label>
+            <textarea id="note" name="note" rows="2" placeholder="Anything you'd like to tell us?"></textarea>
+          </div>
+
+          <label class="form-check full">
+            <input type="checkbox" name="contact" required />
+            I agree to be contacted about my sponsorship.
+          </label>
+
+          <button type="submit" class="action-btn form-submit full">SUBMIT SPONSORSHIP</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- THANK YOU POP-UP -->
+    <div class="thanks-overlay" id="thanks" role="dialog" aria-labelledby="thanks-heading">
+      <div class="thanks-box">
+        <h2 id="thanks-heading">Thank You! 🌲</h2>
+        <p>Your sponsorship request was received. We'll be in touch soon.</p>
+        <a href="sponsor.html" class="action-btn">BACK TO FORM</a>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <p>&copy; 2026 Kalinga Baguio. Made by JDS, for Baguio.</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Kalinga Baguio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="one-page">
+    <!-- PAGE BANNER -->
+    <header class="page-hero">
+      <nav class="navbar" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="education.html">Education</a>
+        <a href="hiring.html">Hiring</a>
+        <a href="sponsors.html">Sponsor/Donate</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+
+      <div class="page-hero-content">
+        <h1>Get in Touch</h1>
+        <p>Questions, ideas, or want to partner with us? Send us a message.</p>
+      </div>
+    </header>
+
+    <main class="hire-main">
+      <!-- INFO PANEL -->
+      <aside class="hire-info" aria-labelledby="info-heading">
+        <h2 id="info-heading">Contact Details</h2>
+
+        <ul class="hire-list">
+          <li>📧 KalingaBaguio@gmail.com</li>
+          <li>📞 0912 345 6789</li>
+          <li>📍 Baguio City, Benguet</li>
+          <li>🕘 Mon to Sat, 9:00 AM to 5:00 PM</li>
+        </ul>
+
+        <h3>Follow Us</h3>
+        <ul class="hire-list">
+          <li>📘 Facebook: Kalinga Baguio</li>
+          <li>📸 Instagram: Kalingabaguio</li>
+        </ul>
+      </aside>
+
+      <!-- CONTACT FORM -->
+      <section class="hire-form-card" aria-labelledby="form-heading">
+        <h2 id="form-heading">Send a Message</h2>
+
+        <form class="hire-form" action="#thanks">
+          <div class="form-field">
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Juan Dela Cruz" required />
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="juan@email.com" required />
+          </div>
+
+          <div class="form-field full">
+            <label for="topic">What is this about?</label>
+            <select id="topic" name="topic" required>
+              <option value="" disabled selected>Select one</option>
+              <option value="hiring">Hiring / Joining the crew</option>
+              <option value="sponsor">Sponsorship</option>
+              <option value="partnership">Partnership</option>
+              <option value="report">Report a trash problem area</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-field full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Type your message here" required></textarea>
+          </div>
+
+          <button type="submit" class="action-btn form-submit full">SEND MESSAGE</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- THANK YOU POP-UP (shows when the URL ends in #thanks) -->
+    <div class="thanks-overlay" id="thanks" role="dialog" aria-labelledby="thanks-heading">
+      <div class="thanks-box">
+        <h2 id="thanks-heading">Message Sent! 🌲</h2>
+        <p>Thanks for reaching out. We'll reply as soon as we can.</p>
+        <a href="contact.html" class="action-btn">BACK TO FORM</a>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <p>&copy; 2026 Kalinga Baguio. Made by JDS, for Baguio.</p>
+    </footer>
+  </body>
+</html>
