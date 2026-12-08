@@ -32,7 +32,7 @@ body {
 
   background-image:
     linear-gradient(rgba(30, 65, 40, 0.45), rgba(30, 65, 40, 0.45)),
-    url("/FINALS_PROJECT/images/clean.jpg");
+    url("/images/clean.jpg");
 
   background-size: cover;
   background-position: center;
