@@ -25,32 +25,6 @@ Kalinga Baguio is a school project made with HTML and CSS only (no frameworks, n
 | FAQ | `pages/faq.html` | Answers to common questions |
 | Contact | `pages/contact.html` | Contact details and message form |
 
-## Project Structure
-
-```
-your-project/
-├── index.html
-├── README.md
-├── pages/
-├── css/
-│   └── style.css
-├── images/
-├── media/
-└── docs/
-```
-
-## Technologies Used
-
-- HTML5
-- CSS3
-- Git and GitHub
-
-## How to View the Site
-
-1. Download or clone this repository.
-2. Open `index.html` in a web browser.
-3. Use the navigation menu to visit every page.
-
 ## Credits
 
 Sources for text, images, and media that are not my own are listed in `docs/DESIGN_NOTES`.
