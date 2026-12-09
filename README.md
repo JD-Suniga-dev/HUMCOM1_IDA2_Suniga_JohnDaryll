@@ -31,4 +31,4 @@ Sources for text, images, and media that are not my own are listed in `docs/DESI
 
 ## Repository
 
-[Paste your GitHub repository link here]
+[text](https://github.com/JD-Suniga-dev/HUMCOM1_IDA2_Suniga_JohnDaryll)
